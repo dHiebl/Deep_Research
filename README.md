@@ -10,14 +10,16 @@ run from the terminal, with clear, minimal scripts.
 - Runs a deep-research workflow that decomposes a query and calls RAG per sub-question
 
 ## Quick Start
-1) Add content:
+1) Install dependencies (uv):
+   - `uv sync`
+2) Add content:
    - Put PDFs/MD files in `source_docs/`
    - Add URLs to `source_docs/urls_to_ingest.txt` (one per line)
-2) Ingest:
+3) Ingest:
    - `python -m src.ingest_all`
-3) Run RAG:
+4) Run RAG:
    - `python -m src.rag_pipeline_chroma`
-4) Run Deep Research:
+5) Run Deep Research:
    - `python -m src.deep_research_chroma`
 
 ## Key Scripts
@@ -32,4 +34,3 @@ run from the terminal, with clear, minimal scripts.
 
 ## Notes
 - All LLM model names are configurable in `config.py`.
-- This repo is intentionally minimal for clarity and interview-friendly review.
