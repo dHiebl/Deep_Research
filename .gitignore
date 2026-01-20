@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+
+# Virtual environments
+.venv
+
+data/
+
+# Keep the folder, ignore its contents
+source_docs/*
+!source_docs/.gitkeep
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Environment files
+.env
+.env.*
